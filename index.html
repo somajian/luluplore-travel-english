@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>luluplore-travel-english</title>
 <!-- Luluplore home-screen icons -->
 <meta name="application-name" content="旅行英文">
@@ -665,10 +665,21 @@
 #view-home .travel-flow-row{max-width:728px;gap:10px}
 #view-home .travel-flow-arrow{display:none}
 #view-home .travel-flow-tile{display:grid;grid-template-columns:44px 1fr;gap:4px 12px;padding:16px 18px;align-items:center;border-radius:18px}
-#view-home .travel-flow-tile .glyph{grid-column:1;grid-row:1/5;background:var(--amber-bg);border-radius:12px;text-align:center;padding:8px 0;font-size:1.35rem}
+#view-home .travel-flow-tile .glyph{grid-column:1;grid-row:1/5;background:none;text-align:center;padding:8px 0;font-size:1.35rem}
 #view-home .travel-flow-tile :is(.step,.title,.desc,.cta){grid-column:2}
 #view-home .travel-flow-tile .title{font-size:1.12rem}
 @media(max-width:480px){#view-home .hero-inner{grid-template-columns:1fr 72px;padding:18px 15px}#view-home .hero-sub{margin-top:6px}#view-home .travel-flow-tile{padding:12px 14px}}
+
+/* Navigation safe area and vocabulary category overview */
+#app{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+#view-travel-cards .back-row,#view-travel-words .back-row,#view-scenarios .back-row{padding-top:20px;margin-bottom:8px}
+#view-travel-cards .page-head,#view-travel-words .page-head,#view-scenarios .page-head{padding-top:16px}
+.back-row .back-link{min-height:44px;position:relative;flex-shrink:0}
+#view-practice .practice-shell{padding-inline:clamp(16px,4vw,40px)}
+#view-travel-words .word-cat-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;overflow:visible;padding:2px 0 14px;margin-bottom:8px}
+#view-travel-words .word-cat-tab{white-space:normal;min-width:0;min-height:44px;padding:8px 5px;border-radius:12px;line-height:1.4;text-align:center;overflow-wrap:anywhere}
+@media(min-width:700px){#view-travel-words .word-cat-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:350px){#view-travel-words .word-cat-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 
 <style>
